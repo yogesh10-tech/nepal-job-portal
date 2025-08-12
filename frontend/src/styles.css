@@ -1,0 +1,6 @@
+﻿/* Tailwind is expected; this is a simple fallback */
+body{font-family:Arial,Helvetica,sans-serif;background:#f6f8fb;margin:0}
+.nav{background:#023E8A;color:white;padding:12px}
+.nav a{color:white;text-decoration:none;margin-right:10px}
+main{padding:20px}
+.card{background:white;padding:16px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
